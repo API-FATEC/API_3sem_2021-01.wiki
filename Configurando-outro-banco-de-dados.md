@@ -107,8 +107,8 @@ Depois:
 
 Localize o arquivo `src/main/java/com/fatec/mom/infra/config/DefaultJpaConfig` e altere os seguintes campos do método `jpaVendorAdapter`:
 
-* adapter.setDatabase(Database.<banco escolhido>);
-* adapter.setDatabasePlatform("<dialect escolhido>");
+* adapter.setDatabase(Database.< banco escolhido >);
+* adapter.setDatabasePlatform("< dialect escolhido >");
 
 ```
     @Bean
