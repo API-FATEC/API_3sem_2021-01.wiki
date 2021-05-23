@@ -11,7 +11,7 @@ Aqui estão:
 - Interfaces Repository que realizam as operações do banco e retornam os objetos de domínio (JPA);
 - Classes Service que realizam todas as operações lógicas do sistema.
 
-## Pacote Infra
+## Pacote [Infra](https://github.com/API-FATEC/API_3sem_2021-01/wiki/Infra)
 Camada de infraestrutura que controla como o sistema funciona.
 Aqui estão:
 - Classes de configuração (qualquer classe marcada com @Configuration) que especificam como o sistema deve funcionar;
