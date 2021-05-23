@@ -1,7 +1,7 @@
 # Composição dos pacotes da aplicação
 A arquitetura da aplicação segue o modelo Domain Driven Design (DDD), que separa a aplicação em camadas e concentrando a lógica do negócio na camada DOMAIN.
 
-## Pacote Application
+## Pacote [Application](https://github.com/API-FATEC/API_3sem_2021-01/wiki/Application)
 Camada de aplicação, onde o usuário pode interagir com o sistema. Contém apenas os controladores REST, com seus devidos endpoints (documentado no Swagger).
 
 ## Pacote Domain
